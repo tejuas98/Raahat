@@ -1,2 +1,0 @@
-# Raahat
-Raahat – Healing in Every Dialect is a HealthTech solution designed to support students’ mental well-being, especially in rural and resource-scarce regions like Jammu & Kashmir. It bridges the gap between clinical psychology and student life by offering culturally sensitive, low-bandwidth, and multilingual mental health support through an AI-powered bot, localized resources, and tele-counseling—helping students move from crisis to confidence in their own language and context
